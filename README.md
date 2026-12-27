@@ -15,6 +15,11 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Chart.js-FF6384?logo=chartdotjs&logoColor=white" alt="Chart.js" />
   <img src="https://img.shields.io/badge/Hardware-ESP8266-00979D?logo=arduino&logoColor=white" alt="ESP8266 Arduino" />
+  <a href="https://anushka10-18.github.io/Noise-Pollution-Monitoring/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-222222?logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://anushka10-18.github.io/Noise-Pollution-Monitoring/">Open Live Website</a></strong>
 </p>
 
 ---
